@@ -38,11 +38,3 @@ Good answers get buried in chat, with no simple way to save them. This turns a w
 `Python` `FastAPI` `TypeScript` `Next.js`
 
 <br>
-
-## Problems I've had to solve
-
-**The AI was recognising the hand, not the camera.** I made it find the device first, then ignore the hand and the room around it.
-
-**Nobody wants to print and stick QR codes on everything.** So Shelfie learns each item from one short video, and the camera does the rest.
-
-**Phones fall asleep halfway through an upload.** I made uploads survive it, so nobody has to start again.
