@@ -19,13 +19,15 @@ Shared gear kept going missing, and nobody could say who had it. My idea was to 
 
 <br>
 
-<a href="https://github.com/RONBTech/RONB_Clipper"><img src="assets/clips.webp" alt="Where's the good part? The RONB Clips editor, cutting a long video into clips." width="100%"></a>
+<a href="https://github.com/RONBTech/RONB_Clipper"><img src="assets/clips.webp" alt="Where's the good part? The RONB Clips editor, cutting a film into four clips." width="100%"></a>
 
 ### [RONB Clips](https://github.com/RONBTech/RONB_Clipper)
 
 A long video has a few moments worth sharing, and finding them means watching all of it. RONB Clips finds them, cuts them to vertical and adds captions word by word. It runs on your own computer, on Windows, Linux and Mac.
 
 `Python` `FastAPI` `React` `Tauri` `FFmpeg`
+
+<sub>Film in the picture: <i>Tears of Steel</i>, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></sub>
 
 <br>
 
